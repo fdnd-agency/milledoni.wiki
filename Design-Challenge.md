@@ -15,7 +15,7 @@ Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Nadia |	[repository](https://github.com/DeBosOs/the-web-is-for-everyone-interactive-functionality)  |	[live site](https://the-web-is-for-everyone-interactive-bcfb.onrender.com) |
+| Nadia |	[repository](https://github.com/nadiachaja/the-web-is-for-everyone-interactive-functionality)  |	[live site](https://the-web-is-for-everyone-interactive-bcfb.onrender.com) |
 | Viresh |	~~[repository](...)~~  |	~~[live site](...)~~ |
 | Akiko |	~~[repository](...)~~  |	~~[live site](...)~~ |
 | Senne |	~~[repository](...)~~  |	~~[live site](...)~~ |

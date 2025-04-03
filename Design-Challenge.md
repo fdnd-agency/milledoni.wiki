@@ -10,16 +10,29 @@ Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.
 
 
 ## Studentenwerk
+
+**Sprint 9: The Web is for Everyone**  
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Nadia |	[repository](https://github.com/DeBosOs/the-web-is-for-everyone-interactive-functionality)  |	[live site](https://the-web-is-for-everyone-interactive-bcfb.onrender.com) |
+| Viresh |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Akiko |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Senne |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Sebas |	[repository](https://github.com/Sebastiaan-hva/the-web-is-for-everyone-interactive-functionality)  |	[live site](https://the-web-is-for-everyone-interactive-vi1h.onrender.com) |
+| Luuk |	[repository](https://github.com/Lutrian1/the-web-is-for-everyone-interactive-functionality)  |	[live site](https://the-web-is-for-everyone-interactive-krhs.onrender.com) |
+
+
 **Sprint 8: Server-Side Rendering**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Nadia |	[repository](...)  |	[live site](...) |
-| Viresh |	[repository](...)  |	[live site](...) |
-| Akiko |	[repository](...)  |	[live site](...) |
-| Senne |	[repository](...)  |	[live site](...) |
-| Sebas |	[repository](...)  |	[live site](...) |
-| Luuk |	[repository](...)  |	[live site](...) |
+| Nadia |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Viresh |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Akiko |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Senne |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Sebas |	~~[repository](...)~~  |	~~[live site](...)~~ |
+| Luuk |	~~[repository](...)~~  |	~~[live site](...)~~ |
 
  
 **Sprint 6: The startup**  

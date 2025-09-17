@@ -14,7 +14,7 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 [Figma Design](https://www.figma.com/design/tHCHwBm3Ujv7wR28VU2BSu/Milledoni)  
 
 ### Content
-[Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)
+[Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)  
 [FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
 

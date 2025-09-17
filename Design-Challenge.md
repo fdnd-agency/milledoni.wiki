@@ -1,12 +1,21 @@
 <img width="269" alt="image" src="https://github.com/user-attachments/assets/674feda3-fbd8-4da3-93d5-fea07251b454" />
 
-## Desig Challenge
-Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.
+Milledoni helpt je in je zoektocht naar het perfecte cadeau.
+
+Een goed cadeau zegt meer dan 1000 woorden. Maar een goed cadeau luistert nauw. Voor wie is het? Hoe goed ken je deze persoon? Wat wil je uitgeven? Wat is de reden van het cadeau? Van gewoon een sympathiek gebaar tot een blijk van waardering, van een cadeau dat je achterlaat op een cadeautafel tot hét groepscadeau op een huwelijk of jubilieum: Milledoni helpt je op weg naar net dat cadeau dat vertelt wat je wilt vertellen.
+
+Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagelijks het web af naar de betere cadeaus. Daarbij geholpen door de even gepassioneerde community! Zo kun je op Milledoni zoeken op leeftijd, bedrag, gelegenheid, maar vind je ook de reacties van anderen op een cadeau!
+
+**Design challenge: Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.**
 
 ## Resources
 
-[FigmaDesign](https://www.figma.com/design/tHCHwBm3Ujv7wR28VU2BSu/Milledoni)  
+### Design
+[Figma Design](https://www.figma.com/design/tHCHwBm3Ujv7wR28VU2BSu/Milledoni)  
+
+### Content
 [Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)
+[FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
 
 ## Studentenwerk

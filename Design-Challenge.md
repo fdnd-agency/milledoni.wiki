@@ -9,7 +9,6 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 **Design challenge: Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.**
 
 
-
 ## Resources
 
 ### Design
@@ -19,6 +18,27 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 [Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)  
 [FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
+## Studentenwerk 2025 - 2026
+
+**Sprint 2: The Client**  
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+
+**Sprint 14: Lose Your Head**  
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
+| ... |	[repository](...)  |	[live site](...) |
 
 <details>
 

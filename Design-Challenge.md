@@ -23,7 +23,7 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 <details>
 
 <summary>
-## Studentenwerk 2024 - 2025
+Studentenwerk 2024 - 2025
 </summary>
 
 **Sprint 9: The Web is for Everyone**  

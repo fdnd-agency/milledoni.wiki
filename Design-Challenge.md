@@ -8,6 +8,8 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 
 **Design challenge: Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.**
 
+
+
 ## Resources
 
 ### Design
@@ -18,7 +20,11 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 [FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
 
-## Studentenwerk
+<details>
+
+<summary>
+## Studentenwerk 2024 - 2025
+</summary>
 
 **Sprint 9: The Web is for Everyone**  
 
@@ -52,4 +58,4 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 | Karima | [repository](https://github.com/Karima002/the-startup-responsive-interactive-website-)  |	[live site](https://karima002.github.io/the-startup-responsive-interactive-website-/) |
 | Kerem	| [repository](https://github.com/Keremttc/the-startup-responsive-interactive-website) |	[live site](https://keremttc.github.io/the-startup-responsive-interactive-website/) |
 | Anouk |	[repository](https://github.com/AnoukdeRooij24/the-startup-responsive-interactive-website) |	[live site](https://anoukderooij24.github.io/the-startup-responsive-interactive-website/) |
-
+</details>

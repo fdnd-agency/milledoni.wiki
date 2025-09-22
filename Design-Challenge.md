@@ -24,21 +24,23 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Rowan |	[repository](...)  |	[live site](...) |
+| Seb |	[repository](...)  |	[live site](...) |
+| Mouaaf |	[repository](...)  |	[live site](...) |
+| Semih |	[repository](...)  |	[live site](...) |
+| Yassine |	[repository](...)  |	[live site](...) |
+| Sadaf |	[repository](...)  |	[live site](...) |
+| Meraicho |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Clarice
+* Colin
+* Anouar
+
+
+[repository](https://github.com/fdnd-agency/milledoni)  
+[live site](...) 
 
 <details>
 

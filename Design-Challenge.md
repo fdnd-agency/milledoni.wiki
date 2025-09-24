@@ -31,6 +31,7 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 | Yassine |	[repository](...)  |	[live site](...) |
 | Sadaf |	[repository](...)  |	[live site](...) |
 | Meraicho |	[repository](...)  |	[live site](...) |
+| Mete |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 

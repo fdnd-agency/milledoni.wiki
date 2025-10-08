@@ -26,7 +26,7 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 | :--------------- | :--------------- | :--------------- |
 | Rowan |	[repository](...)  |	[live site](...) |
 | Seb |	[repository](...)  |	[live site](...) |
-| Mouaaf |	[repository](...)  |	[live site](...) |
+| Mouaad |	[repository](...)  |	[live site](...) |
 | Semih |	[repository](...)  |	[live site](...) |
 | Yassine |	[repository](...)  |	[live site](...) |
 | Sadaf |	[repository](...)  |	[live site](...) |

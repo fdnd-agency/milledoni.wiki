@@ -28,7 +28,7 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 | Seb |	[repository](https://github.com/SebBastiaans/the-client-website)  |	[live site](https://sebbastiaans.github.io/the-client-website/) |
 | Mouaad |	[repository](https://github.com/Mouaad020/the-client-website)  |	[live site](https://mouaad020.github.io/the-client-website/) |
 | Semih |	[repository](https://github.com/hexterty46/the-client-website/)  |	[live site](https://hexterty46.github.io/the-client-website/) |
-| Yassine |	[repository](https://github.com/yassineAk1/the-client-website)  |	[live site](https://github.com/yassineAk1/the-client-website) |
+| Yassine |	[repository](https://github.com/yassineAk1/the-client-website)  |	[live site](https://yassineak1.github.io/the-client-website/) |
 | Sadaf |	[repository](https://github.com/sadaf-design/the-client-website) |	[live site](...) |
 | Meraicho |	[repository](...)  |	[live site](...) |
 | Mete |	[repository](https://github.com/Mete2004/the-client-website)  |	[live site](https://mete2004.github.io/the-client-website/) |

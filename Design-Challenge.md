@@ -18,6 +18,11 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 [Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)  
 [FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
+### Links
+[repository](https://github.com/fdnd-agency/milledoni)  
+[live site](...) 
+
+<!--
 ## Studentenwerk 2025 - 2026
 
 **Sprint 2: The Client**  
@@ -38,10 +43,6 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 * Clarice
 * Colin
 * Anouar
-
-
-[repository](https://github.com/fdnd-agency/milledoni)  
-[live site](...) 
 
 <details>
 
@@ -82,3 +83,4 @@ Studentenwerk 2024 - 2025
 | Kerem	| [repository](https://github.com/Keremttc/the-startup-responsive-interactive-website) |	[live site](https://keremttc.github.io/the-startup-responsive-interactive-website/) |
 | Anouk |	[repository](https://github.com/AnoukdeRooij24/the-startup-responsive-interactive-website) |	[live site](https://anoukderooij24.github.io/the-startup-responsive-interactive-website/) |
 </details>
+-->

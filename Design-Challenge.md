@@ -22,10 +22,16 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 [repository](https://github.com/fdnd-agency/milledoni)  
 [live site](...) 
 
-<!--
-## Studentenwerk 2025 - 2026
+## Studentenwerk
 
-**Sprint 2: The Client**  
+**Semester 1 - The Static Web**  
+
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
+
+
+Sprint 2: The Client
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
@@ -38,14 +44,21 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 | Meraicho |	[repository](...)  |	[live site](...) |
 | Mete |	[repository](https://github.com/Mete2004/the-client-website)  |	[live site](https://mete2004.github.io/the-client-website/) |
 
-**Sprint 14: Lose Your Head**  
+
+
+
+
+**Semester 3 - Workflow, Tooling & Frameworks**  
+
+Sprint 14: Lose Your Head
 
 * Clarice
 * Colin
 * Anouar
 
-<details>
 
+
+<!--
 <summary>
 Studentenwerk 2024 - 2025
 </summary>

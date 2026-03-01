@@ -28,24 +28,12 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
-
-
-Sprint 2: The Client
-
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| Rowan |	[repository](https://github.com/scar055/the-client-website)  |	[live site](https://scar055.github.io/the-client-website/) |
-| Seb |	[repository](https://github.com/SebBastiaans/the-client-website)  |	[live site](https://sebbastiaans.github.io/the-client-website/) |
-| Mouaad |	[repository](https://github.com/Mouaad020/the-client-website)  |	[live site](https://mouaad020.github.io/the-client-website/) |
-| Semih |	[repository](https://github.com/hexterty46/the-client-website/)  |	[live site](https://hexterty46.github.io/the-client-website/) |
-| Yassine |	[repository](https://github.com/yassineAk1/the-client-website)  |	[live site](https://yassineak1.github.io/the-client-website/) |
-| Sadaf |	[repository](https://github.com/sadaf-design/the-client-website) |	[live site](...) |
-| Meraicho |	[repository](...)  |	[live site](...) |
-| Mete |	[repository](https://github.com/Mete2004/the-client-website)  |	[live site](https://mete2004.github.io/the-client-website/) |
-
-
-
+| Rowan | [Sprint 2](https://github.com/scar055/the-client-website) |  | [Sprint 4](https://github.com/scar055/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/scar055/fix-the-flow-interactive-website) |
+| Seb | [Sprint 2](https://github.com/SebBastiaans/the-client-website) | [Sprint 3](https://github.com/SebBastiaans/all-human-accessible-website) | [Sprint 4](https://github.com/SebBastiaans/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/SebBastiaans/fix-the-flow-interactive-website) |
+| Mouaad | [Sprint 2](https://github.com/Mouaad020/the-client-website) | [Sprint 3](https://github.com/Mouaad020/all-human-accessible-website) | [Sprint 4](https://github.com/Mouaad020/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Mouaad020/fix-the-flow-interactive-website) |
+| Semih | [Sprint 2](https://github.com/hexterty46/the-client-website) | [Sprint 3](https://github.com/Hexterty46/all-human-accessible-website) | [Sprint 4](https://github.com/Hexterty46/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Hexterty46/fix-the-flow-interactive-website) |
+| Yassine | [Sprint 2](https://github.com/yassineAk1/the-client-website) | [Sprint 3](https://github.com/yassineAk1/all-human-accessible-website) | [Sprint 4](https://github.com/yassineAk1/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/yassineAk1/fix-the-flow-interactive-website) |
+| Mete | [Sprint 2](https://github.com/Mete2004/the-client-website) | [Sprint 3](https://github.com/Mete2004/all-human-accessible-website) | [Sprint 4](https://github.com/Mete2004/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Mete2004/fix-the-flow-interactive-website) |
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  

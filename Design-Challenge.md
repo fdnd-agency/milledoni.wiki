@@ -9,6 +9,18 @@ Gedreven door een passie voor gepaste, passende cadeaus, struint Milledoni dagel
 **Design challenge: Ontwerp en ontwikkel het Milledoni platform aan de hand van het nieuwe design.**
 
 
+## Epics semester 2
+
+### Filteren & zoeken
+Ontwerp en ontwikkel een filter- en zoekfunctie van cadeausuggesties.
+
+### Categoriepagina’s
+Ontwerp en ontwikkel categoriepagina’s.
+
+### Bookmarklet (nice to have)
+Ontwerp en ontwikkel een bookmarklet waarmee gebruikers eenvoudig externe URL’s met cadeausuggesties kunnen opslaan in hun Milledoni omgeving.
+
+
 ## Resources
 
 ### Design

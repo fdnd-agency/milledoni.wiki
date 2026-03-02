@@ -47,6 +47,17 @@ Ontwerp en ontwikkel een bookmarklet waarmee gebruikers eenvoudig externe URL’
 | Yassine | [Sprint 2](https://github.com/yassineAk1/the-client-website) | [Sprint 3](https://github.com/yassineAk1/all-human-accessible-website) | [Sprint 4](https://github.com/yassineAk1/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/yassineAk1/fix-the-flow-interactive-website) |
 | Mete | [Sprint 2](https://github.com/Mete2004/the-client-website) | [Sprint 3](https://github.com/Mete2004/all-human-accessible-website) | [Sprint 4](https://github.com/Mete2004/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Mete2004/fix-the-flow-interactive-website) |
 
+**Semester 2 - Data-Driven Web**
+
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Angel | ... | ... | ... | ... |
+| Sven | ... | ... | ... | ... |
+| Khitam | ... | ... | ... | ... |
+| Maarten | ... | ... | ... | ... |
+| Kurollos | ... | ... | ... | ... |
+| Luka | ... | ... | ... | ... |
+| Ahlem | ... | ... | ... | ... |
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 

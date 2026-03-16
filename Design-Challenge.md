@@ -57,7 +57,7 @@ Ontwerp en ontwikkel een bookmarklet waarmee gebruikers eenvoudig externe URL’
 | Maarten | ... | ... | ... | ... |
 | Kurollos | ... | ... | ... | ... |
 | Luka | ... | ... | ... | ... |
-| Ahlem | ... | ... | ... | ... |
+| Ahlam | ... | ... | ... | ... |
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 

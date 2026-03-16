@@ -26,8 +26,13 @@ Ontwerp en ontwikkel een bookmarklet waarmee gebruikers eenvoudig externe URL’
 ### Design
 [Figma Design](https://www.figma.com/design/tHCHwBm3Ujv7wR28VU2BSu/Milledoni)  
 
-### Content
-[Milledoni Products API Endpoint](https://fdnd-agency.directus.app/items/milledoni_products)  
+### API Endpoints
+https://fdnd-agency.directus.app/items/milledoni_products
+https://fdnd-agency.directus.app/items/milledoni_users
+https://fdnd-agency.directus.app/items/milledoni_lists
+https://fdnd-agency.directus.app/items/milledoni_users_lists
+
+### Prototype
 [FDND Protoype](https://milledoni.dev.fdnd.nl/)
 
 ### Links

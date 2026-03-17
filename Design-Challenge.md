@@ -57,13 +57,16 @@ Ontwerp en ontwikkel een bookmarklet waarmee gebruikers eenvoudig externe URL’
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Angel | ... | ... | ... | ... |
-| Sven | ... | ... | ... | ... |
-| Khitam | ... | ... | ... | ... |
-| Maarten | ... | ... | ... | ... |
-| Kurollos | ... | ... | ... | ... |
-| Luka | ... | ... | ... | ... |
-| Ahlam | ... | ... | ... | ... |
+| Ahlam | [Sprint 8](https://github.com/ahlamad/server-side-rendering-server-side-website) | ... | ... | ... |
+| Angel | [Sprint 8](https://github.com/Angelaaliyah12/server-side-rendering-server-side-website) | ... | ... | ... |
+| Sven | [Sprint 8](https://github.com/Svenvandijk22/server-side-rendering-server-side-website) | ... | ... | ... |
+| Khitam | [Sprint 8](https://github.com/khiettt/server-side-rendering-server-side-website) | ... | ... | ... |
+| Maarten | [Sprint 8](https://github.com/MaartentePoele/server-side-rendering-server-side-website) | ... | ... | ... |
+| Kurollos | [Sprint 8](https://github.com/Kurollos/server-side-rendering-server-side-website) | ... | ... | ... |
+| Luka | [Sprint 8](https://github.com/Millie8969/server-side-rendering-server-side-website) | ... | ... | ... |
+
+
+
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
 
